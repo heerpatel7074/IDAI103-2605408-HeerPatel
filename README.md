@@ -16,8 +16,8 @@ CoachBot AI – An intelligent, personalised sports coaching platform powered by
 
 ## 🔗 Project Links
 
-- **Live Streamlit Application:** 
-- **Canva ** [Add your Canva link here]
+- **Live Streamlit Application:https://idai103-2605408-heerpatel-epfajqpwwvofg26obohgxu.streamlit.app
+- **Canva link:https://canva.link/uorkqh3iy4w9lxw
 
 
 ## 📌 About the Project
